@@ -1,0 +1,11 @@
+{
+  "name": "learning-site",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "katex": "0.19.1",
+    "markdown-it": "15.2.1",
+    "markdown-it-texmath": "1.0.0"
+  }
+}

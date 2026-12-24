@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio theory and robustness | Learning</title>
+<link rel="icon" href="../assets/icon.svg">
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><a class="site" href="../index.html"><img src="../assets/icon.svg" alt="" width="26" height="26">Learning</a>
+<details><summary>Contents</summary><div class="menu">
+<div><b>Portfolio theory and robustness</b>
+<a href="index.html" aria-current="page">Overview</a>
+<a href="code-tour.html">Code tour</a>
+<a href="01-markowitz.html">1. Markowitz</a>
+<a href="01b-portfolio-selection-revisited.html">1b. Shkolnik</a>
+<a href="02-michaud.html">2. Michaud</a>
+<a href="03-ledoit-wolf.html">3. Ledoit</a>
+<a href="04-demiguel-garlappi-uppal.html">4. DeMiguel</a>
+<a href="05-goldfarb-iyengar.html">5. Goldfarb</a></div>
+<div><b>On this page</b>
+<a href="#start-here">Start here</a>
+<a href="#reading-order">Reading order</a>
+<a href="#more-papers">More papers</a></div>
+</div></details></header>
+<main>
+<h1>Portfolio theory and robustness</h1>
+<p>Why portfolios that look optimal on paper often do badly in practice, and what to do about it. Each note opens with code, then gives a summary, the main derivations, what to question, and a self-test.</p>
+<h2 id="start-here">Start here</h2>
+<ul>
+<li><a href="code-tour.html">Code tour</a></li>
+</ul>
+<h2 id="reading-order">Reading order</h2>
+<ol class="papers">
+<li><span class="number">1</span><div>
+<a class="paper" href="01-markowitz.html">Portfolio Selection</a> <span class="status">to read</span>
+<p class="meta">Harry Markowitz, 1952. Journal of Finance. <a href="https://doi.org/10.1111/j.1540-6261.1952.tb01525.x">Paper page</a></p>
+<p>The trade-off between expected return and variance, and the efficient frontier.</p>
+</div></li>
+<li><span class="number">1b</span><div>
+<a class="paper" href="01b-portfolio-selection-revisited.html">Portfolio Selection Revisited</a> <span class="status">to read</span>
+<p class="meta">Alex Shkolnik, Alec Kercheval, Hubeyb Gurdogan, Lisa R. Goldberg, Haim Bar, 2024. Annals of Operations Research. <a href="https://doi.org/10.1007/s10479-024-06340-7">Paper page</a></p>
+<p>Why large optimized portfolios underreport their risk, and how to correct the factor directions.</p>
+</div></li>
+<li><span class="number">2</span><div>
+<a class="paper" href="02-michaud.html">The Markowitz Optimization Enigma: Is 'Optimized' Optimal?</a> <span class="status">to read</span>
+<p class="meta">Richard O. Michaud, 1989. Financial Analysts Journal. <a href="https://doi.org/10.2469/faj.v45.n1.31">Paper page</a></p>
+<p>Optimizers bet hardest on the inputs with the largest errors.</p>
+</div></li>
+<li><span class="number">3</span><div>
+<a class="paper" href="03-ledoit-wolf.html">Honey, I Shrunk the Sample Covariance Matrix</a> <span class="status">to read</span>
+<p class="meta">Olivier Ledoit, Michael Wolf, 2004. Journal of Portfolio Management. <a href="http://ledoit.net/honey_abstract.htm">Paper page</a></p>
+<p>Average the noisy covariance with a simple one, using a formula for the weight.</p>
+</div></li>
+<li><span class="number">4</span><div>
+<a class="paper" href="04-demiguel-garlappi-uppal.html">Optimal Versus Naive Diversification</a> <span class="status">to read</span>
+<p class="meta">Victor DeMiguel, Lorenzo Garlappi, Raman Uppal, 2009. Review of Financial Studies. <a href="https://doi.org/10.1093/rfs/hhm075">Paper page</a></p>
+<p>Fourteen models against equal weights, and how much data optimization needs to win.</p>
+</div></li>
+<li><span class="number">5</span><div>
+<a class="paper" href="05-goldfarb-iyengar.html">Robust Portfolio Selection Problems</a> <span class="status">to read</span>
+<p class="meta">Donald Goldfarb, Garud Iyengar, 2003. Mathematics of Operations Research. <a href="https://doi.org/10.1287/moor.28.1.1.14260">Paper page</a></p>
+<p>Worst-case portfolios with uncertainty sets that come from regression.</p>
+</div></li>
+</ol>
+<h2 id="more-papers">More papers</h2>
+<ul>
+<li>Shihao Gu, Bryan Kelly, Dacheng Xiu, 2020. <a href="https://doi.org/10.1093/rfs/hhaa009">Empirical Asset Pricing via Machine Learning</a>. Review of Financial Studies 33(5), 2223-2273. <a href="https://www.nber.org/papers/w25398">Free version</a></li>
+<li>Hans Buehler, Lukas Gonon, Josef Teichmann, Ben Wood, 2019. <a href="https://doi.org/10.1080/14697688.2019.1571683">Deep Hedging</a>. Quantitative Finance 19(8), 1271-1291. <a href="https://arxiv.org/abs/1802.03042">Free version</a></li>
+</ul>
+</main>
+<footer><span></span><a href="code-tour.html"><small>Next</small>Code tour</a></footer>
+</body>
+</html>

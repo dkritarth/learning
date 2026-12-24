@@ -1,0 +1,5 @@
+# Copyrighted PDFs and other people's repositories stay on this machine.
+/papers/
+/code/
+node_modules/
+__pycache__/
